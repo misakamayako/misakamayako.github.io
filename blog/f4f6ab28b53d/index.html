@@ -1,8 +1,8 @@
-<!DOCTYPE html><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css" integrity="sha512-fHwaWebuwA7NSF5Qg/af4UeDx9XqUpYpOGgubo3yWu+b2IQR4UeQwbb42Ti7gVAjNtVoI/I9TEoYeu9omwcC6g==" crossorigin="anonymous"><html lang="zh-hans" class="h-full w-full m-0"><head><meta charset="utf-8"><link rel="icon" type="image/jepg" href="/favicon.ico"><meta name="viewport" content="width=device-width"><meta name="google-site-verification" content="-RgOsAO7rMTpJ8vNk8-ILdAA8VmiTEUc9HiUVVTKeEs"><meta name="generator" content="Astro v7.4.4"><meta name="description" content="御坂网络 Mayako Space，记录技术文章、在线工具、图集与个人项目。"><link rel="canonical" href="https://misakamayako.github.io/blog/f4f6ab28b53d/"><meta property="og:type" content="website"><meta property="og:title" content="✨御坂网络-Challenge–Response 身份验证概述✨"><meta property="og:description" content="御坂网络 Mayako Space，记录技术文章、在线工具、图集与个人项目。"><meta property="og:url" content="https://misakamayako.github.io/blog/f4f6ab28b53d/"><meta property="og:image" content="https://misakamayako.github.io/favicon.jpg"><meta property="og:site_name" content="御坂网络"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="✨御坂网络-Challenge–Response 身份验证概述✨"><meta name="twitter:description" content="御坂网络 Mayako Space，记录技术文章、在线工具、图集与个人项目。"><meta name="twitter:image" content="https://misakamayako.github.io/favicon.jpg"><title>✨御坂网络-Challenge–Response 身份验证概述✨</title><link rel="stylesheet" href="/_astro/global.ReQycX2m.css"><style>/*! tailwindcss v4.3.3 | MIT License | https://tailwindcss.com */
-@layer properties{@supports (((-webkit-hyphens:none)) and (not (margin-trim:inline))) or ((-moz-orient:inline) and (not (color:rgb(from red r g b)))){*,:before,:after,::backdrop{--tw-border-style:solid}}}.okTgGW_footer{font-size:var(--text-sm,.875rem);line-height:var(--tw-leading,var(--text-sm--line-height,calc(1.25 / .875)));color:var(--color-stone-400,oklch(70.9% .01 56.259));text-align:center;padding-block:calc(var(--spacing,.25rem) * 4);border-top-color:var(--color-zinc-50,oklch(98.5% 0 none));border-top-style:var(--tw-border-style);background-color:var(--color-slate-900,oklch(20.8% .042 265.755));border-top-width:2px;width:100%;position:relative}.okTgGW_footer a{text-decoration-line:underline}@property --tw-border-style{syntax:"*";inherits:false;initial-value:solid}
-/*! tailwindcss v4.3.3 | MIT License | https://tailwindcss.com */
-@layer properties{@supports (((-webkit-hyphens:none)) and (not (margin-trim:inline))) or ((-moz-orient:inline) and (not (color:rgb(from red r g b)))){*,:before,:after,::backdrop{--tw-border-style:solid;--tw-translate-x:0;--tw-translate-y:0;--tw-translate-z:0}}}.q0UmqG_menu{height:calc(var(--spacing,.25rem) * 16);padding-right:calc(var(--spacing,.25rem) * 16);border-bottom-color:var(--color-zinc-50,oklch(98.5% 0 none));border-bottom-style:var(--tw-border-style);text-align:right;border-bottom-width:2px}.q0UmqG_menu a{padding-inline:calc(var(--spacing,.25rem) * 2);padding-block:calc(var(--spacing,.25rem) * 2);font-size:var(--text-xl,1.25rem);line-height:var(--tw-leading,var(--text-xl--line-height,calc(1.75 / 1.25)));color:var(--color-zinc-50,oklch(98.5% 0 none));margin-top:calc(var(--spacing,.25rem) * 2.5);display:inline-block}@media (hover:hover){.q0UmqG_menu a:hover{--tw-translate-y:calc(var(--spacing,.25rem) * -.5);translate:var(--tw-translate-x) var(--tw-translate-y);color:var(--color-sky-500,oklch(68.5% .169 237.323))}}.q0UmqG_menu a{transition-property:color,background-color,border-color,outline-color,text-decoration-color,fill,stroke,--tw-gradient-from,--tw-gradient-via,--tw-gradient-to;transition-timing-function:var(--tw-ease,var(--default-transition-timing-function,cubic-bezier(.4, 0, .2, 1)));transition-duration:var(--tw-duration,var(--default-transition-duration,.15s));transition-property:transform,translate,scale,rotate;transition-timing-function:var(--tw-ease,var(--default-transition-timing-function,cubic-bezier(.4, 0, .2, 1)));transition-duration:var(--tw-duration,var(--default-transition-duration,.15s))}.q0UmqG_navLink{padding-inline:calc(var(--spacing,.25rem) * 2);padding-block:calc(var(--spacing,.25rem) * 2);font-size:var(--text-xl,1.25rem);line-height:var(--tw-leading,var(--text-xl--line-height,calc(1.75 / 1.25)));color:var(--color-zinc-50,oklch(98.5% 0 none));margin-top:calc(var(--spacing,.25rem) * 2.5);display:inline-block}@media (hover:hover){.q0UmqG_navLink:hover{color:var(--color-sky-500,oklch(68.5% .169 237.323))}}.q0UmqG_navLink{transition:color .4s}.q0UmqG_avatar{float:right;border-radius:.25rem;display:inline-block;overflow:hidden}@property --tw-border-style{syntax:"*";inherits:false;initial-value:solid}@property --tw-translate-x{syntax:"*";inherits:false;initial-value:0}@property --tw-translate-y{syntax:"*";inherits:false;initial-value:0}@property --tw-translate-z{syntax:"*";inherits:false;initial-value:0}
-</style><link rel="stylesheet" href="/_astro/_slug_.qdchj5uw.css"><script type="module" src="/_astro/page.tougUCvb.js"></script></head><body class="w-full h-full flex flex-col"><div class="bg-slate-800 h-screen flex flex-col"><div class="bg-slate-700 w-full"><div class="q0UmqG_avatar"><img src="/avatar.jpg" width="62" height="62" alt=""></div><nav class="q0UmqG_menu"><a href="/" class="q0UmqG_navLink">home</a><a href="/blog/" class="q0UmqG_navLink">blog</a><a href="/essay/" class="q0UmqG_navLink">essay</a><a href="/utils/" class="q0UmqG_navLink">utils</a><a href="/dream-map/" class="inline-block">dream map</a><a href="/album/" class="q0UmqG_navLink">album</a><a href="/about-me/" class="q0UmqG_navLink">about me</a></nav></div><div class="flex p-4 grow flex-row h-full overflow-hidden"><aside class="w-1/4 ml-4 md:block min-w-[200px] overflow-auto pr-2"><div class="sticky top-4 space-y-6"><div class="bg-slate-700 p-4 rounded-lg"><img src="/avatar.jpg" class="w-16 h-16 rounded-full mx-auto"><p class="text-white text-center mt-2">作者：misakamayako</p><p class="text-white text-center mt-2">发布时间：2025/10/13</p></div><div class="bg-slate-700 p-4 rounded-lg"><h3 class="text-emerald-400 mb-2">简介</h3><p class="text-white font-light mb-2">挑战-响应是一种安全的认证协议，通过动态随机挑战和密码学计算验证身份，避免密码在网络中明文传输。服务器生成一次性随机数发送给客户端，客户端使用预共享密钥计算并返回响应，服务器验证响应以完成认证。该机制能有效防止重放攻击，适用于网络认证、API安全等场景，是构建零信任架构的重要基础。</p></div><!-- 2. 关联文章 --><!-- 3. 随机文章 --><div class="bg-slate-700 p-4 rounded-lg"><h3 class="text-emerald-400 mb-2">随便看看</h3><div id="random-posts" class="flex flex-wrap gap-2"></div></div></div></aside><main class="grow h-full overflow-auto w-3/4 px-8"><article class="text-zinc-200 mb-2 prose lg:prose-xl prose-stone
+<!DOCTYPE html><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css" integrity="sha512-fHwaWebuwA7NSF5Qg/af4UeDx9XqUpYpOGgubo3yWu+b2IQR4UeQwbb42Ti7gVAjNtVoI/I9TEoYeu9omwcC6g==" crossorigin="anonymous"><html lang="zh-hans" class="h-full w-full m-0"><head><meta charset="utf-8"><link rel="icon" type="image/jepg" href="/favicon.ico"><meta name="viewport" content="width=device-width"><meta name="google-site-verification" content="-RgOsAO7rMTpJ8vNk8-ILdAA8VmiTEUc9HiUVVTKeEs"><meta name="generator" content="Astro v7.4.13"><meta name="description" content="御坂网络 Mayako Space，记录技术文章、在线工具、图集与个人项目。"><link rel="canonical" href="https://misakamayako.github.io/blog/f4f6ab28b53d/"><meta property="og:type" content="website"><meta property="og:title" content="✨御坂网络-Challenge–Response 身份验证概述✨"><meta property="og:description" content="御坂网络 Mayako Space，记录技术文章、在线工具、图集与个人项目。"><meta property="og:url" content="https://misakamayako.github.io/blog/f4f6ab28b53d/"><meta property="og:image" content="https://misakamayako.github.io/favicon.jpg"><meta property="og:site_name" content="御坂网络"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="✨御坂网络-Challenge–Response 身份验证概述✨"><meta name="twitter:description" content="御坂网络 Mayako Space，记录技术文章、在线工具、图集与个人项目。"><meta name="twitter:image" content="https://misakamayako.github.io/favicon.jpg"><title>✨御坂网络-Challenge–Response 身份验证概述✨</title><link rel="stylesheet" href="/_astro/global.ChKtAHZl.css"><style>/*! tailwindcss v4.3.5 | MIT License | https://tailwindcss.com */
+@layer properties{@supports (((-webkit-hyphens:none)) and (not (margin-trim:block))) or ((-moz-orient:inline) and (not (color:rgb(from red r g b)))){*,:before,:after,::backdrop{--tw-border-style:solid}}}.okTgGW_footer{font-size:var(--text-sm,.875rem);line-height:var(--tw-leading,var(--text-sm--line-height,calc(1.25 / .875)));color:var(--color-stone-400,oklch(70.9% .01 56.259));text-align:center;padding-block:calc(var(--spacing,.25rem) * 4);border-top-color:var(--color-zinc-50,oklch(98.5% 0 none));border-top-style:var(--tw-border-style);background-color:var(--color-slate-900,oklch(20.8% .042 265.755));border-top-width:2px;width:100%;position:relative}.okTgGW_footer a{text-decoration-line:underline}@property --tw-border-style{syntax:"*";inherits:false;initial-value:solid}
+/*! tailwindcss v4.3.5 | MIT License | https://tailwindcss.com */
+@layer properties{@supports (((-webkit-hyphens:none)) and (not (margin-trim:block))) or ((-moz-orient:inline) and (not (color:rgb(from red r g b)))){*,:before,:after,::backdrop{--tw-border-style:solid;--tw-translate-x:0;--tw-translate-y:0;--tw-translate-z:0}}}.q0UmqG_menu{height:calc(var(--spacing,.25rem) * 16);padding-right:calc(var(--spacing,.25rem) * 16);border-bottom-color:var(--color-zinc-50,oklch(98.5% 0 none));border-bottom-style:var(--tw-border-style);text-align:right;border-bottom-width:2px}.q0UmqG_menu a{padding-inline:calc(var(--spacing,.25rem) * 2);padding-block:calc(var(--spacing,.25rem) * 2);font-size:var(--text-xl,1.25rem);line-height:var(--tw-leading,var(--text-xl--line-height,calc(1.75 / 1.25)));color:var(--color-zinc-50,oklch(98.5% 0 none));margin-top:calc(var(--spacing,.25rem) * 2.5);display:inline-block}@media (hover:hover){.q0UmqG_menu a:hover{--tw-translate-y:calc(var(--spacing,.25rem) * -.5);translate:var(--tw-translate-x) var(--tw-translate-y);color:var(--color-sky-500,oklch(68.5% .169 237.323))}}.q0UmqG_menu a{transition-property:color,background-color,border-color,outline-color,text-decoration-color,fill,stroke,--tw-gradient-from,--tw-gradient-via,--tw-gradient-to;transition-timing-function:var(--tw-ease,var(--default-transition-timing-function,cubic-bezier(.4, 0, .2, 1)));transition-duration:var(--tw-duration,var(--default-transition-duration,.15s));transition-property:transform,translate,scale,rotate;transition-timing-function:var(--tw-ease,var(--default-transition-timing-function,cubic-bezier(.4, 0, .2, 1)));transition-duration:var(--tw-duration,var(--default-transition-duration,.15s))}.q0UmqG_navLink{padding-inline:calc(var(--spacing,.25rem) * 2);padding-block:calc(var(--spacing,.25rem) * 2);font-size:var(--text-xl,1.25rem);line-height:var(--tw-leading,var(--text-xl--line-height,calc(1.75 / 1.25)));color:var(--color-zinc-50,oklch(98.5% 0 none));margin-top:calc(var(--spacing,.25rem) * 2.5);display:inline-block}@media (hover:hover){.q0UmqG_navLink:hover{color:var(--color-sky-500,oklch(68.5% .169 237.323))}}.q0UmqG_navLink{transition:color .4s}.q0UmqG_avatar{float:right;border-radius:.25rem;display:inline-block;overflow:hidden}@property --tw-border-style{syntax:"*";inherits:false;initial-value:solid}@property --tw-translate-x{syntax:"*";inherits:false;initial-value:0}@property --tw-translate-y{syntax:"*";inherits:false;initial-value:0}@property --tw-translate-z{syntax:"*";inherits:false;initial-value:0}
+</style><link rel="stylesheet" href="/_astro/_slug_.JAILN82N.css"><script type="module" src="/_astro/page.tougUCvb.js"></script></head><body class="w-full h-full flex flex-col"><div class="bg-slate-800 h-screen flex flex-col"><div class="bg-slate-700 w-full"><div class="q0UmqG_avatar"><img src="/avatar.jpg" width="62" height="62" alt=""></div><nav class="q0UmqG_menu"><a href="/" class="q0UmqG_navLink">home</a><a href="/blog/" class="q0UmqG_navLink">blog</a><a href="/essay/" class="q0UmqG_navLink">essay</a><a href="/utils/" class="q0UmqG_navLink">utils</a><a href="/dream-map/" class="inline-block">dream map</a><a href="/album/" class="q0UmqG_navLink">album</a><a href="/about-me/" class="q0UmqG_navLink">about me</a></nav></div><div class="flex p-4 grow flex-row h-full overflow-hidden"><aside class="w-1/4 ml-4 md:block min-w-[200px] overflow-auto pr-2"><div class="sticky top-4 space-y-6"><div class="bg-slate-700 p-4 rounded-lg"><img src="/avatar.jpg" class="w-16 h-16 rounded-full mx-auto"><p class="text-white text-center mt-2">作者：misakamayako</p><p class="text-white text-center mt-2">发布时间：2025/10/13</p></div><div class="bg-slate-700 p-4 rounded-lg"><h3 class="text-emerald-400 mb-2">简介</h3><p class="text-white font-light mb-2">挑战-响应是一种安全的认证协议，通过动态随机挑战和密码学计算验证身份，避免密码在网络中明文传输。服务器生成一次性随机数发送给客户端，客户端使用预共享密钥计算并返回响应，服务器验证响应以完成认证。该机制能有效防止重放攻击，适用于网络认证、API安全等场景，是构建零信任架构的重要基础。</p></div><!-- 2. 关联文章 --><!-- 3. 随机文章 --><div class="bg-slate-700 p-4 rounded-lg"><h3 class="text-emerald-400 mb-2">随便看看</h3><div id="random-posts" class="flex flex-wrap gap-2"></div></div></div></aside><main class="grow h-full overflow-auto w-3/4 px-8"><article class="text-zinc-200 mb-2 prose lg:prose-xl prose-stone
                  prose-headings:text-current prose-strong:text-current prose-code:text-current
                  prose-a:text-violet-200 prose-blockquote:text-stone-100"><header><h1>Challenge–Response 身份验证概述</h1></header><p>Challenge–Response（挑战-响应）是一类认证协议，其中验证方（如服务器）向客户端发送一个随机挑战（nonce），客户端必须基于事先共享的秘密（如密码或密钥）计算出正确的响应才能被认证。该过程可分为以下几个步骤：</p>
 <ul>
@@ -23,48 +23,48 @@
 <p>此外，一些认证方案在挑战-响应基础上加入时间戳或随机数。例如Oracle HMAC方案要求请求头中包含时间戳且与当前时间误差不能超过15分钟，用以防止重放。总之，挑战-响应通过<strong>动态且不可重用的挑战</strong>来防重放，但只有在严格设计和安全实现下才能有效。</p>
 <h2 id="常见认证方式对比">常见认证方式对比</h2>
 <p>下表对比了挑战-响应与其他常见API认证方式的基本原理、防重放机制、优缺点等：</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>方法</th><th>验证原理及防重放机制</th><th>优点</th><th>缺点</th></tr></thead><tbody><tr><td><strong>Challenge–Response</strong><br>（挑战-响应）</td><td>验证服务器为每次请求生成随机挑战，客户端使用预共享密码/密钥对挑战进行哈希/签名后返回响应。由于挑战唯一，旧的挑战/响应无法重用。</td><td>- 凭证不明文传输<br>- 动态挑战防止重放<br>- 可支持双向认证</td><td>- 需服务器保存挑战状态，增加实现复杂度<br>- 若秘密泄露仍然无法防御<br>- 每次认证需额外交互回合</td></tr><tr><td><strong>JWT（JSON Web Token）</strong></td><td>认证后服务器发放签名令牌（可包含用户信息），客户端后续请求携带该令牌。重放防御依赖令牌的有效期和（可选的）唯一ID（jti）；否则令牌在有效期内可被重放。如果 JWT 在其有效期内未被撤销，攻击者可以重放该令牌。</td><td>- 无状态，易扩展<br>- 自包含，可携带用户权限等信息</td><td>- 不能即时撤销（除非维护黑名单）<br>- 令牌泄露或签名弱易被滥用<br>- 有效期内可能被重放（需使用 jti 等机制防范）</td></tr><tr><td><strong>OAuth2</strong></td><td>使用标准授权流程生成访问令牌（Bearer Token）。本身无挑战-响应机制，通常在第一步授权服务认证后发放令牌。防重放依赖令牌策略（短期过期、绑定TLS等）。若不使用加强措施（如PKCE），令牌或授权码被窃取后可重用。</td><td>- 广泛标准，支持第三方授权和细粒度权限<br>- 流程灵活，支持多种场景（社交登录、OAuth2.0授权码流等）</td><td>- 实现复杂度高，需HTTPS保障<br>- 配置和部署容易出错<br>- 令牌若泄露可能被滥用（需要额外机制防护）</td></tr><tr><td><strong>HMAC 签名认证</strong></td><td>客户端对请求内容（包括时间戳、URI、参数等）使用共享密钥进行 HMAC 签名，服务器验证签名。可在请求中加入时间戳或一次性随机串来防止重放。Oracle示例要求时间戳不超过15分钟，否则拒绝，从而抑制重放。</td><td>- 轻量快速，无需服务端会话<br>- 不直接传输敏感信息，只传签名结果</td><td>- 需保护共享密钥，一旦泄露风险极高<br>- 时间窗口内可能重放，需要严格时间检查<br>- 缺少标准撤销机制</td></tr><tr><td><strong>Mutual TLS（双向TLS）</strong></td><td>客户端持有数字证书，在 TLS 握手阶段进行双向证书交换验证。握手过程中双方使用随机数生成会话密钥，因此每次连接都使用新随机数，可天然防止简单重放。</td><td>- 强身份验证（基于证书），无需额外发送密码<br>- 通信全程加密，不易被窃听或篡改</td><td>- 证书管理复杂，需要 PKI 基础设施<br>- 浏览器跨域支持有限，不适合纯公共API（通常用于企业内部服务）</td></tr></tbody></table>
+<table>
+<thead>
+<tr>
+<th>方法</th>
+<th>验证原理及防重放机制</th>
+<th>优点</th>
+<th>缺点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Challenge–Response</strong><br>（挑战-响应）</td>
+<td>验证服务器为每次请求生成随机挑战，客户端使用预共享密码/密钥对挑战进行哈希/签名后返回响应。由于挑战唯一，旧的挑战/响应无法重用。</td>
+<td>- 凭证不明文传输<br>- 动态挑战防止重放<br>- 可支持双向认证</td>
+<td>- 需服务器保存挑战状态，增加实现复杂度<br>- 若秘密泄露仍然无法防御<br>- 每次认证需额外交互回合</td>
+</tr>
+<tr>
+<td><strong>JWT（JSON Web Token）</strong></td>
+<td>认证后服务器发放签名令牌（可包含用户信息），客户端后续请求携带该令牌。重放防御依赖令牌的有效期和（可选的）唯一ID（jti）；否则令牌在有效期内可被重放。如果 JWT 在其有效期内未被撤销，攻击者可以重放该令牌。</td>
+<td>- 无状态，易扩展<br>- 自包含，可携带用户权限等信息</td>
+<td>- 不能即时撤销（除非维护黑名单）<br>- 令牌泄露或签名弱易被滥用<br>- 有效期内可能被重放（需使用 jti 等机制防范）</td>
+</tr>
+<tr>
+<td><strong>OAuth2</strong></td>
+<td>使用标准授权流程生成访问令牌（Bearer Token）。本身无挑战-响应机制，通常在第一步授权服务认证后发放令牌。防重放依赖令牌策略（短期过期、绑定TLS等）。若不使用加强措施（如PKCE），令牌或授权码被窃取后可重用。</td>
+<td>- 广泛标准，支持第三方授权和细粒度权限<br>- 流程灵活，支持多种场景（社交登录、OAuth2.0授权码流等）</td>
+<td>- 实现复杂度高，需HTTPS保障<br>- 配置和部署容易出错<br>- 令牌若泄露可能被滥用（需要额外机制防护）</td>
+</tr>
+<tr>
+<td><strong>HMAC 签名认证</strong></td>
+<td>客户端对请求内容（包括时间戳、URI、参数等）使用共享密钥进行 HMAC 签名，服务器验证签名。可在请求中加入时间戳或一次性随机串来防止重放。Oracle示例要求时间戳不超过15分钟，否则拒绝，从而抑制重放。</td>
+<td>- 轻量快速，无需服务端会话<br>- 不直接传输敏感信息，只传签名结果</td>
+<td>- 需保护共享密钥，一旦泄露风险极高<br>- 时间窗口内可能重放，需要严格时间检查<br>- 缺少标准撤销机制</td>
+</tr>
+<tr>
+<td><strong>Mutual TLS（双向TLS）</strong></td>
+<td>客户端持有数字证书，在 TLS 握手阶段进行双向证书交换验证。握手过程中双方使用随机数生成会话密钥，因此每次连接都使用新随机数，可天然防止简单重放。</td>
+<td>- 强身份验证（基于证书），无需额外发送密码<br>- 通信全程加密，不易被窃听或篡改</td>
+<td>- 证书管理复杂，需要 PKI 基础设施<br>- 浏览器跨域支持有限，不适合纯公共API（通常用于企业内部服务）</td>
+</tr>
+</tbody>
+</table>
 <h2 id="现代替代方案">现代替代方案</h2>
 <p>近年来出现了更现代化的认证方案，可以在安全性和用户体验上优于传统挑战-响应。例如：</p>
 <ul>
